@@ -1,5 +1,8 @@
 # Courses at ITMO University
 
+[Digital diploma](https://diploma.itmo.ru/docs/44B8B3AAEE4CF7A4FAE5325F0689B8CF)
+Grade Point Average: 4.94
+
 ## Master's degree - Artificial intelligence 2023-2025
 | Subject \ Semester number                                                                                                                | 1 | 2 | 3 | 4 |
 |:-----------------------------------------------------------------------------------------------------------------------------------------|:-:|:-:|:-:|:-:|
@@ -19,7 +22,7 @@
 
 [Digital diploma](https://diploma.itmo.ru/docs/1921FE62EB9A1163618BDEB47A6491E3)
 
-Grade Point Average: 4.0
+Grade Point Average: 4.00
 
 | Subject \ Semester number                                                                                                                                             | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 |:----------------------------------------------------------------------------------------------------------------------------------------------------------------------|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
