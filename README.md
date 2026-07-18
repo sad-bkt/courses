@@ -17,6 +17,11 @@ Grade Point Average: 4.94
 | Аpplied time series analysis                                                                                                             |   | x |   |   |
 | Computer vision technologies                                                                                                             |   | x |   |   |
 | Project seminar ([NymphLens](https://github.com/sad-bkt/prompt_engineering), [Wonderslide](https://github.com/sad-bkt/photo_generation)) | x | x |   |   |
+| Data Science Simulator ([karpov.courses](https://karpov.courses/simulator-ds))                                                           |   |   | x |   |
+| Multimodal Models                                                                                                                        |   |   | x |   |
+| Cases of application of machine learning with Radoslav Neychev                                                                           |   |   | x |   |
+| Hard-ML ([karpov.courses](https://karpov.courses/ml-hard))                                                                               |   |   |   | x |
+| 3d Computer Vision (SHAD course)                                                                                                         |   |   |   | x |
 
 ## Bachelor's degree - Information systems and technologies 2019 - 2023
 
@@ -45,7 +50,7 @@ Grade Point Average: 4.00
 | Additional Physics Chapters                                                                                                                                           |   |   |   | x |   |   |   |   |
 | Math statistics                                                                                                                                                       |   |   |   | x |   |   |   |   |
 | Programming technologies (in Java)                                                                                                                                    |   |   |   | x |   |   |   |   |
-| Applied Mathematics                                                                                                                                                   |   |   |   | x |   |   |   |   |
+| [Applied Mathematics](https://github.com/NiHummel/Optimization_Methods)                                                                                                                                                   |   |   |   | x |   |   |   |   |
 | Software Development Tools                                                                                                                                            |   |   |   | x |   |   |   |   |
 | Electrical and electronics engineering                                                                                                                                |   |   |   | x |   |   |   |   |
 | Image processing                                                                                                                                                      |   |   |   |   | x |   |   |   |
